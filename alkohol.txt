@@ -1,0 +1,36 @@
+Pivo;Velkopopovický Kozel 11;4.6
+Pivo;Pilsner Urquell 12;4.4
+Pivo;Originál 10 Gambrinus;4.3
+Pivo;Argus Premium Strong;7.5
+Pivo;Braník jedenáctka;4.8
+Víno;Chardonnay bílé suché;14
+Víno;Cabernet Sauvignon červené polosuché;15
+Víno;Ryzlink rýnský bílé polosladké;12
+Tvrdý alkohol;vodka 42 below;42
+Tvrdý alkohol;vodka Amundsen;37.5
+Tvrdý alkohol;vodka Russian Standard;40
+Tvrdý alkohol;rum Božkov Originál;37.5
+Tvrdý alkohol;rum Barcelo Imperial;38
+Tvrdý alkohol;rum Božkov Bílý;30
+Tvrdý alkohol;rum Pampero Blanco;37.5
+Tvrdý alkohol;gin Beefeater;40
+Tvrdý alkohol;gin Bombay;40
+Tvrdý alkohol;Božkov Zelená;19
+Tvrdý alkohol;Božkov Griotte;18
+Tvrdý alkohol;Missis Vaječný sen;15
+Tvrdý alkohol;Tequila Herradura Anejo;40
+Tvrdý alkohol;Absinth Zelený;70
+Tvrdý alkohol;Tatratea Lesní ovoce;62
+Tvrdý alkohol;Tatratea Originál;52
+Tvrdý alkohol;Alpa;60
+Tvrdý alkohol;Whisky Jack Daniles;40
+Tvrdý alkohol;Jágr;35
+Čisté pití;Sprite;0
+Čisté pití;Tonic bílý;0
+Čisté pití;Coca Cola;0
+Čisté pití;Fanta;0
+Čisté pití;Voda;0
+Čisté pití;Pomerančový džus;0
+Čisté pití;Jablečný džus;0
+Čisté pití;Rybízový džus;0
+Čisté pití;RedBull;0

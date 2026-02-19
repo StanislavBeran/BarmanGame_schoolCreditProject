@@ -1,0 +1,30 @@
+Zelené oko;Božkov Zelená;Velkopopovický Kozel 11;uncommon
+Radler;Pilsner Urquell 12;Sprite;common
+Hadí uštknutí;Argus Premium Strong;Jablečný džus;uncommon
+Vařič vody;Braník jedenáctka;Whisky Jack Daniles;rare
+Diesel;Originál 10 Gambrinus;Coca Cola;common
+Houba;Cabernet Sauvignon červené polosuché;Coca Cola;uncommon
+Vínžus;Cabernet Sauvignon červené polosuché;Pomerančový džus;common
+Chladič;Chardonnay bílé suché;Sprite;uncommon
+Sladká pusa;Ryzlink rýnský bílé polosladké;Božkov Griotte;uncommon
+Vodkodžus;vodka 42 below;Pomerančový džus;common
+Vodkodžuszwei;vodka Amundsen;Jablečný džus;uncommon
+Kuba libros;rum Božkov Originál;Coca Cola;common
+Exkrement v trávě;rum Barcelo Imperial;Božkov Zelená;rare
+Tórum;rum Božkov Bílý;Tonic bílý;uncomon
+Bílá síla;rum Pampero Blanco;vodka Russian Standard;epic
+Teleport;vodka Russian Standard;Absinth Zelený;legendary
+Londýn;gin Beefeater;Whisky Jack Daniles;epic
+Džintonik;gin Bombay;Tonic bílý;common
+Žabí flusanec;Božkov Zelená;Missis Vaječný sen;common
+Lepihub;Missis Vaječný sen;Božkov Griotte;common
+Tequila sluníčko;Tequila Herradura Anejo;Pomerančový džus;common
+Mexický výtrus;Tequila Herradura Anejo;rum Božkov Originál;rare
+Přelezení zdi;Tequila Herradura Anejo;Whisky Jack Daniles;epic
+Zelenos upgrejdos;Absinth Zelený;Božkov Zelená;epic
+Tatranské hory;Tatratea Lesní ovoce;Tatratea Originál;legendary
+Vítr z hor;Alpa;Božkov Zelená;epic
+Alpský Rizzling;Alpa;Rybízový džus;rare
+Létající jelen;Jágr;RedBull;uncommon
+Dabltrabl;Tatratea Originál;rum Božkov Originál;epic
+Jelen v lese;Tatratea Lesní ovoce;Jágr;rare
